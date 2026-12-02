@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bloom</title>
+  <meta name="description" content="Bloom : l'anglais de terrain, à l'oral et à l'écrit, chaque jour.">
+  <meta name="theme-color" content="#FBF6F1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121526" media="(prefers-color-scheme: dark)">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Bloom">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="./css/app.css">
+</head>
+<body>
+  <div id="app" class="app">
+    <main id="view" class="view" tabindex="-1" aria-live="polite"></main>
+    <nav id="tabbar" class="tabbar" aria-label="Navigation principale"></nav>
+  </div>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <noscript>Bloom a besoin de JavaScript pour fonctionner.</noscript>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

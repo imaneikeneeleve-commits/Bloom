@@ -1,0 +1,39 @@
+{
+  "series": "Signals in Lisbon",
+  "note": "Feuilleton fictif. Tous les personnages et organisations sont inventés.",
+  "chapters": [
+    { "id": "st01", "n": 1, "title": "The Badge", "paragraphs": [
+      "Elena had rehearsed her introduction a dozen times on the plane, yet when she reached the registration desk in Lisbon, her badge said \"Elena Marsh — Observer\" in letters that seemed far too large. Observer. As if she were there to watch birds.",
+      "The hall was buzzing with people who all seemed to know each other. Hugs, inside jokes, half-finished sentences about incidents she could only guess at. She was taken aback by how familiar everyone was, as though the conference were a family reunion she had not been invited to.",
+      "\"First time?\" asked a voice behind her. A tall man with a paper cup of coffee and a badge that read \"Daniel Reyes — Incident Response\" was smiling at her, not unkindly.",
+      "\"Is it that obvious?\" she said.",
+      "\"Only because you're reading the programme like it's a crime scene.\" He nodded towards the coffee station. \"Come on. Rule number one of this place: nobody shares anything before their second coffee.\""
+    ], "expressions": [
+      { "en": "to be taken aback", "fr": "être déconcertée", "ex": "I was taken aback by how open she was." },
+      { "en": "a family reunion", "fr": "des retrouvailles de famille", "ex": "The conference felt like a family reunion." },
+      { "en": "not unkindly", "fr": "sans méchanceté", "ex": "He laughed, not unkindly." }
+    ], "question": "Why does Elena feel like an outsider? Answer out loud in 30 seconds." },
+    { "id": "st02", "n": 2, "title": "Amber", "paragraphs": [
+      "On the second day, Daniel's session ran late. Elena slipped into the back row just as he put up a slide marked TLP:AMBER and the room went quiet, as if someone had dimmed the lights.",
+      "\"What you're about to see stays within your organisations,\" he said. Nobody took photos. Nobody needed to be told twice.",
+      "Afterwards, she found him by the window. \"Can I ask you something? Why does everyone respect that label? Nobody can actually enforce it.\"",
+      "Daniel thought for a moment. \"Because if you break it, you don't get fined. You get forgotten. People stop calling you.\" He shrugged. \"In this community, that's worse.\"",
+      "Elena wrote it down before she could lose it: you don't get fined, you get forgotten. It was the most interesting thing anyone had said to her in months, and she had a feeling it would end up in her thesis."
+    ], "expressions": [
+      { "en": "to slip into", "fr": "se glisser dans", "ex": "She slipped into the back row." },
+      { "en": "nobody needed to be told twice", "fr": "personne ne se le fit dire deux fois", "ex": "The rule was clear; nobody needed to be told twice." },
+      { "en": "to enforce", "fr": "faire respecter (une règle)", "ex": "There is no authority to enforce the rules." }
+    ], "question": "Explain Daniel's idea in your own words: why is being forgotten worse than being fined?" },
+    { "id": "st03", "n": 3, "title": "Rain over the conference", "paragraphs": [
+      "On the last evening, the closing reception moved indoors when the rain began. Elena found herself sharing a narrow table with Daniel and a sceptical engineer who kept asking what exactly a political scientist was doing there.",
+      "\"Trust,\" she said. \"I'm trying to understand how it's built between people who are paid to be suspicious.\"",
+      "The engineer laughed. \"Good luck. We don't trust anyone.\" Daniel raised an eyebrow. \"You sent me your logs at three in the morning last March.\"",
+      "\"That's different. That was you.\" The engineer paused, then frowned, as if he had just heard himself. Elena said nothing. She had learned that the best interviews sometimes happened when you stopped asking questions.",
+      "When the rain eased, Daniel walked her to the tram stop. \"Will you come back next year?\" he asked. She looked at her badge, still saying Observer. \"I think,\" she said, \"I'd like to be more than an observer.\""
+    ], "expressions": [
+      { "en": "to raise an eyebrow", "fr": "hausser un sourcil", "ex": "She raised an eyebrow at the suggestion." },
+      { "en": "as if he had just heard himself", "fr": "comme s'il venait de s'entendre", "ex": "He stopped, as if he had just heard himself." },
+      { "en": "the rain eased", "fr": "la pluie se calma", "ex": "We left when the rain eased." }
+    ], "question": "What did Elena learn about interviewing in this chapter? Answer out loud in one minute." }
+  ]
+}

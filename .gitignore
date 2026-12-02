@@ -1,0 +1,4 @@
+tests/last-results.json
+*.bloom
+node_modules/
+.DS_Store

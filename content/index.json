@@ -1,0 +1,10 @@
+{
+  "contentVersion": 1,
+  "files": {
+    "cards": "cards.json",
+    "speaking": "speaking.json",
+    "writing": "writing.json",
+    "terrain": "terrain.json",
+    "stories": "stories.json"
+  }
+}

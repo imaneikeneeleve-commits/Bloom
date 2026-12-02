@@ -1,0 +1,63 @@
+{
+  "sections": [
+    { "id": "acces", "title": "Accès au terrain", "desc": "Se présenter, écrire, relancer", "icon": "✉️" },
+    { "id": "entretiens", "title": "Entretiens", "desc": "Ouvrir, relancer, reformuler, conclure", "icon": "🎙️" },
+    { "id": "meetings", "title": "Meetings et conférences", "desc": "Small talk, prendre la parole, réseauter", "icon": "☕" },
+    { "id": "simulation", "title": "Simulation d'entretien", "desc": "Un personnage fictif vous répond (IA)", "icon": "🎭" },
+    { "id": "jourj", "title": "Mode Jour J", "desc": "Échauffement de 10 minutes, hors connexion", "icon": "⏱️" },
+    { "id": "debrief", "title": "Débrief", "desc": "Notes de terrain privées, en anglais", "icon": "📓" }
+  ],
+  "sensitive": [
+    { "topic": "Défection", "blunt": "Has another team ever betrayed you?", "tactful": "Without going into specifics, have you ever had an experience where sharing didn't go as expected?" },
+    { "topic": "Rivalités géopolitiques", "blunt": "Do you share less with teams from rival countries?", "tactful": "Does the context of a partner's country ever shape how or what you share?" },
+    { "topic": "TLP enfreint", "blunt": "Do people break TLP rules?", "tactful": "How do you react when you feel that a TLP label hasn't been fully respected?" },
+    { "topic": "Méfiance envers un nouvel entrant", "blunt": "Do you trust new members?", "tactful": "How do you usually get to know a team that has just joined?" },
+    { "topic": "Pression de l'État", "blunt": "Does your government tell you what to share?", "tactful": "How much room for manoeuvre do you have when deciding what to share?" }
+  ],
+  "reformulations": [
+    { "said": "Honestly, I don't really care about the rules. If I know the guy, I'll share.", "model": "So, if I understand correctly, personal knowledge of the recipient matters more to you than formal rules?" },
+    { "said": "New teams, well, we wait and see. It takes time.", "model": "You're saying that trust with newcomers builds up gradually, through experience?" },
+    { "said": "After that incident, we basically stopped sending them anything for a year.", "model": "So a single incident led to a long pause in sharing with that team?" },
+    { "said": "TLP is fine, but what really matters is the community.", "model": "If I'm following you, the sense of community carries more weight than the labels themselves?" },
+    { "said": "With some countries, we share, but we keep it very high level.", "model": "So the relationship exists, but the level of detail depends on the partner's context?" }
+  ],
+  "personas": [
+    { "id": "national", "name": "Anna", "role": "Responsable d'un CERT national européen (fictive)", "style": "Formal, precise, open but careful about anything governmental.", "opening": "Good morning. I have about forty minutes. What would you like to know?" },
+    { "id": "soc", "name": "Raj", "role": "Analyste dans un SOC privé (fictif)", "style": "Friendly, informal, speaks fast, uses some jargon, values personal relationships.", "opening": "Hey, nice to meet you! So you're studying trust in FIRST? Fire away." },
+    { "id": "sceptic", "name": "Mr. Laurent", "role": "Membre méfiant d'une équipe gouvernementale (fictif)", "style": "Reserved and suspicious of researchers. Gives short answers until reassured.", "opening": "I agreed to this call, but I should say upfront that there's a lot I can't discuss." },
+    { "id": "board", "name": "Dr. Okafor", "role": "Ancienne membre du conseil d'administration (fictive)", "style": "Reflective, historical perspective, enjoys big-picture questions.", "opening": "It's always nice when academics take an interest in our community. Where would you like to start?" }
+  ],
+  "dialogues": [
+    { "id": "dl-coffee", "title": "Pause café", "lines": [
+      { "who": "Them", "en": "Morning! Busy first day, isn't it?" },
+      { "who": "You", "en": "It really is. I'm Imane, by the way. I don't think we've met." },
+      { "who": "Them", "en": "Nice to meet you, I'm Sam. Which team are you with?" },
+      { "who": "You", "en": "I'm actually not with a team. I'm a PhD researcher studying how trust works in the FIRST community." },
+      { "who": "Them", "en": "Oh, interesting. That's a big topic for us." },
+      { "who": "You", "en": "I'd love to hear your perspective at some point, if you have time this week." }
+    ] },
+    { "id": "dl-chair", "title": "Aborder un chair de session", "lines": [
+      { "who": "You", "en": "Excuse me, do you have a minute? I really enjoyed the session you chaired this morning." },
+      { "who": "Them", "en": "Thank you, glad you found it useful." },
+      { "who": "You", "en": "I'm doing a PhD on cooperation between incident response teams, and the point about newcomers really resonated with my research." },
+      { "who": "Them", "en": "Ah, that's a recurring discussion in our working group." },
+      { "who": "You", "en": "Would it be possible for me to sit in on one of your meetings, as a silent observer?" },
+      { "who": "Them", "en": "Possibly. Send me an email and I'll check with the group." },
+      { "who": "You", "en": "Wonderful, I'll follow up by email today. Thank you so much." }
+    ] },
+    { "id": "dl-wg", "title": "Réunion de groupe de travail", "lines": [
+      { "who": "Chair", "en": "Let's move on to item three, onboarding new members. Any thoughts?" },
+      { "who": "Them", "en": "I think the current sponsorship process works quite well." },
+      { "who": "You", "en": "Could I come in here? Building on that, it might be worth looking at what happens after admission, during the first year." },
+      { "who": "Chair", "en": "Good point. What do you have in mind?" },
+      { "who": "You", "en": "Maybe a mentoring scheme, so that new teams build a track record faster." }
+    ] }
+  ],
+  "jourj": [
+    { "kind": "speak", "ref": "sh-pitch", "label": "Pitch en shadowing", "minutes": 2 },
+    { "kind": "speak", "ref": "sp-consent", "label": "Ouvrir l'entretien", "minutes": 2 },
+    { "kind": "speak", "ref": "sh-relances", "label": "5 relances", "minutes": 2 },
+    { "kind": "speak", "ref": "sh-terms", "label": "Prononciation des termes clés", "minutes": 2 },
+    { "kind": "speak", "ref": "sp-close", "label": "Clore l'entretien", "minutes": 2 }
+  ]
+}
